@@ -1,0 +1,42 @@
+{
+  "Programming": [
+    "Python",
+    "Java",
+    "C++",
+    "JavaScript",
+    "SQL",
+    "R"
+  ],
+  "Data Science and AI": [
+    "Machine Learning",
+    "Deep Learning",
+    "NLP",
+    "Computer Vision",
+    "TensorFlow",
+    "PyTorch",
+    "Scikit-learn",
+    "Pandas",
+    "NumPy",
+    "Statistics"
+  ],
+  "Data Engineering and Databases": [
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB",
+    "Apache Spark",
+    "Kafka",
+    "ETL",
+    "Power BI",
+    "Tableau",
+    "Excel"
+  ],
+  "Cloud and Development": [
+    "AWS",
+    "Azure",
+    "Docker",
+    "Git",
+    "REST API",
+    "FastAPI",
+    "Streamlit"
+  ]
+}

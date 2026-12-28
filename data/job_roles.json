@@ -1,0 +1,195 @@
+[
+  {
+    "role_name": "Data Analyst",
+    "category": "Analytics",
+    "description": "Analyze business data, create dashboards, prepare reports, and communicate insights.",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Pandas",
+      "Statistics",
+      "Power BI"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Tableau",
+      "Data Visualization"
+    ]
+  },
+  {
+    "role_name": "Data Scientist",
+    "category": "Data Science",
+    "description": "Build statistical and machine learning models to solve business and research problems.",
+    "required_skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Statistics",
+      "Machine Learning",
+      "Scikit-learn"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "TensorFlow",
+      "Data Visualization"
+    ]
+  },
+  {
+    "role_name": "Machine Learning Engineer",
+    "category": "AI/ML",
+    "description": "Develop, evaluate, and deploy machine learning models in software systems.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-learn",
+      "Git",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "FastAPI",
+      "TensorFlow",
+      "SQL"
+    ]
+  },
+  {
+    "role_name": "Python Developer",
+    "category": "Software Development",
+    "description": "Develop Python applications, backend services, automation scripts, and APIs.",
+    "required_skills": [
+      "Python",
+      "Git",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "FastAPI",
+      "SQL",
+      "Docker"
+    ]
+  },
+  {
+    "role_name": "AI Engineer",
+    "category": "AI/ML",
+    "description": "Build AI-powered applications using machine learning, deep learning, and deployment tools.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "Git"
+    ],
+    "preferred_skills": [
+      "TensorFlow",
+      "PyTorch",
+      "Docker",
+      "REST API"
+    ]
+  },
+  {
+    "role_name": "NLP Engineer",
+    "category": "AI/ML",
+    "description": "Create systems that process, classify, search, and understand human language.",
+    "required_skills": [
+      "Python",
+      "NLP",
+      "Machine Learning"
+    ],
+    "preferred_skills": [
+      "Deep Learning",
+      "PyTorch",
+      "TensorFlow",
+      "REST API"
+    ]
+  },
+  {
+    "role_name": "Business Intelligence Analyst",
+    "category": "Analytics",
+    "description": "Transform business data into dashboards, KPIs, and decision-support reports.",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Statistics"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Pandas",
+      "Tableau"
+    ]
+  },
+  {
+    "role_name": "Data Engineer",
+    "category": "Data Engineering",
+    "description": "Build data pipelines, integrate data sources, and maintain analytical data systems.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Apache Spark",
+      "Kafka",
+      "AWS",
+      "Docker"
+    ]
+  },
+  {
+    "role_name": "SQL Developer",
+    "category": "Databases",
+    "description": "Design queries, stored procedures, and database solutions for applications and analytics.",
+    "required_skills": [
+      "SQL",
+      "MySQL"
+    ],
+    "preferred_skills": [
+      "PostgreSQL",
+      "Python",
+      "ETL"
+    ]
+  },
+  {
+    "role_name": "Computer Vision Engineer",
+    "category": "AI/ML",
+    "description": "Develop image and video understanding systems using computer vision techniques.",
+    "required_skills": [
+      "Python",
+      "Computer Vision",
+      "Deep Learning"
+    ],
+    "preferred_skills": [
+      "OpenCV",
+      "TensorFlow",
+      "PyTorch"
+    ]
+  },
+  {
+    "role_name": "Backend Developer",
+    "category": "Software Development",
+    "description": "Develop server-side applications, APIs, database integrations, and backend services.",
+    "required_skills": [
+      "Python",
+      "REST API",
+      "SQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "FastAPI",
+      "Docker",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "role_name": "Junior Software Developer",
+    "category": "Software Development",
+    "description": "Develop, test, debug, and maintain software applications under technical guidance.",
+    "required_skills": [
+      "Python",
+      "Git"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "REST API",
+      "JavaScript"
+    ]
+  }
+]

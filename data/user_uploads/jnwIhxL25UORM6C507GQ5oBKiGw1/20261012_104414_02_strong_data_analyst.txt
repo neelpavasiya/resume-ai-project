@@ -1,0 +1,4 @@
+Isha Shah
+Education: MSc Applied Analytics
+Projects: Cleaned transaction data with Python and pandas. Used SQL joins, aggregations and window functions. Built Excel and Tableau dashboards. Performed statistics and monthly business reporting.
+Skills: Python, SQL, pandas, Excel, Tableau, data preprocessing, visualization, statistics, reporting.

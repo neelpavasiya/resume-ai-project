@@ -1,0 +1,5 @@
+Vivaan Rao
+Education: BTech IT
+Experience: Frontend Developer
+Developed responsive websites using HTML, CSS, JavaScript and React. Built UI components and integrated REST APIs.
+Skills: HTML, CSS, JavaScript, React, Git, REST APIs, frontend development.

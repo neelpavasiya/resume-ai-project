@@ -1,0 +1,4 @@
+Meera Kulkarni
+Education: BSc Mathematics
+Projects: Used Python, NumPy and matplotlib for numerical analysis. Studied probability and statistics. Completed a machine learning classification project.
+Skills: Python, NumPy, matplotlib, mathematics, statistics, machine learning.

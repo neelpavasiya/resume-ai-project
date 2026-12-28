@@ -1,0 +1,5 @@
+Aarav Mehta
+Education: BSc Data Science
+Experience: Data Analyst Intern, 8 months
+Cleaned sales and customer data using Python and pandas. Wrote SQL queries for KPI reports. Built Excel and Power BI dashboards. Used descriptive statistics to identify trends.
+Skills: Python, SQL, pandas, NumPy, Excel, Power BI, data cleaning, visualization, statistics, dashboards.

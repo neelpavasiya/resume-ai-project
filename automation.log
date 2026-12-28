@@ -1,0 +1,103 @@
+2026-12-15 15:43:45 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-0\test_tracker_init_columns_and_0\test_tracker.xlsx
+2026-12-15 15:43:45 [INFO] [tracker] Tracker update complete: added=2, skipped_duplicates=3
+2026-12-15 15:43:45 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-0\test_email_sender_sends_and_up0\tracker.xlsx
+2026-12-15 15:43:45 [INFO] [tracker] Tracker update complete: added=2, skipped_duplicates=0
+2026-12-15 15:43:45 [INFO] [email_sender] Starting Module 2: AI-Tailored Cold Email Sender (dry_run=False)...
+2026-12-15 15:43:45 [INFO] [tracker] Updated row 2 status -> Sent
+2026-12-15 15:43:45 [INFO] [email_sender] Sent email 1/1 (daily total 1/15) to rohan@datacorp.in for Data Analyst at DataCorp Mumbai
+2026-12-15 15:43:45 [INFO] [email_sender] Email sender complete: eligible=1, sent=1, failed=0, deferred_by_cap=0
+2026-12-15 15:43:45 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-0\test_portal_applier_non_intera0\tracker.xlsx
+2026-12-15 15:43:45 [INFO] [tracker] Tracker update complete: added=1, skipped_duplicates=0
+2026-12-15 15:43:45 [INFO] [portal_applier] Starting Module 3: Portal Application Assistant (max_links=10)...
+2026-12-15 15:43:45 [WARNING] [portal_applier] Resume file not found at C:\Users\Neel\OneDrive\Documents\resume_ai_project\Neel_Pavasiya_Resume.pdf. Auto-upload will be skipped until Neel_Pavasiya_Resume.pdf is placed in root.
+2026-12-15 15:43:45 [WARNING] [portal_applier] Non-interactive terminal detected; portal assistant requires human-in-the-loop review. Marking nothing automatically—run portal_applier.py interactively to review & submit.
+2026-12-15 15:43:56 [INFO] [main] =================================================================
+2026-12-15 15:43:56 [INFO] [main] Daily Job Automation Pipeline started at 2026-12-15 15:43:56 IST
+2026-12-15 15:43:56 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\OneDrive\Documents\resume_ai_project\Mumbai_Job_Tracker.xlsx
+2026-12-15 15:43:56 [INFO] [scraper] Starting Module 1: Daily Job & HR Lead Discovery...
+2026-12-15 15:43:56 [INFO] [scraper] Running DuckDuckGo query: ("Data Analyst" OR "BI Analyst" OR "Power BI") "Mumbai" ("fresher" OR "0-1" OR "junior") ("@" OR "hr@")
+2026-12-15 15:44:03 [INFO] [scraper] Running DuckDuckGo query: ("Junior AI" OR "ML Engineer" OR "Data Science") ("Mumbai" OR "Remote") ("fresher" OR "intern" OR "0-1") ("@" OR "send resume")
+2026-12-15 15:44:12 [INFO] [scraper] Running DuckDuckGo query: site:linkedin.com/posts ("Data Analyst" OR "BI Analyst" OR "Data Science" OR "AI/ML") ("Mumbai" OR "Remote") "@"
+2026-12-15 15:44:19 [INFO] [scraper] Running DuckDuckGo query: site:naukri.com/job-listings ("Data Analyst" OR "Business Intelligence" OR "Data Science" OR "Machine Learning") mumbai fresher
+2026-12-15 15:44:22 [WARNING] [scraper] DuckDuckGo search error (timelimit=d): No results found.
+2026-12-15 15:44:27 [WARNING] [scraper] DuckDuckGo search error (timelimit=w): No results found.
+2026-12-15 15:44:29 [INFO] [scraper] Running DuckDuckGo query: site:internshala.com ("data science" OR "data analytics" OR "machine learning" OR "business intelligence") (mumbai OR "work from home")
+2026-12-15 15:44:36 [INFO] [scraper] DuckDuckGo discovery yielded 6 candidate leads
+2026-12-15 15:44:48 [INFO] [scraper] LinkedIn guest discovery yielded 12 candidate leads
+2026-12-15 15:44:56 [INFO] [scraper] Internshala discovery yielded 13 candidate leads
+2026-12-15 15:44:56 [INFO] [tracker] Tracker update complete: added=26, skipped_duplicates=5
+2026-12-15 15:44:56 [INFO] [scraper] Discovery finished: total_raw=31, added=26, skipped_duplicates=5
+2026-12-15 15:44:56 [INFO] [main] [1/3] Scraper summary: {'raw_found': 31, 'added': 26, 'skipped_duplicates': 5}
+2026-12-15 15:44:56 [INFO] [email_sender] Starting Module 2: AI-Tailored Cold Email Sender (dry_run=True)...
+2026-12-15 15:44:56 [INFO] [email_sender] [DRY RUN] Would send to complaints@internshala.com (Internshala - Analytics Jobs) | Subject: Application for Analytics Jobs at Internshala — Neel Pavasiya (M.Sc. AI)
+2026-12-15 15:44:56 [INFO] [email_sender] Email sender complete: eligible=1, sent=1, failed=0, deferred_by_cap=0
+2026-12-15 15:44:56 [INFO] [main] [2/3] Email sender summary: {'eligible': 1, 'sent': 1, 'failed': 0, 'skipped_cap': 0}
+2026-12-15 15:44:56 [INFO] [main] Daily Job Automation Pipeline finished in 60.0s (exit_code=0)
+2026-12-15 15:44:56 [INFO] [main] =================================================================
+2026-12-15 15:46:16 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-1\test_tracker_init_columns_and_0\test_tracker.xlsx
+2026-12-15 15:46:16 [INFO] [tracker] Tracker update complete: added=2, skipped_duplicates=3
+2026-12-15 15:46:16 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-1\test_email_sender_sends_and_up0\tracker.xlsx
+2026-12-15 15:46:16 [INFO] [tracker] Tracker update complete: added=2, skipped_duplicates=0
+2026-12-15 15:46:16 [INFO] [email_sender] Starting Module 2: AI-Tailored Cold Email Sender (dry_run=False)...
+2026-12-15 15:46:16 [INFO] [tracker] Updated row 2 status -> Sent
+2026-12-15 15:46:16 [INFO] [email_sender] Sent email 1/1 (daily total 1/15) to rohan@datacorp.in for Data Analyst at DataCorp Mumbai
+2026-12-15 15:46:16 [INFO] [email_sender] Email sender complete: eligible=1, sent=1, failed=0, deferred_by_cap=0
+2026-12-15 15:46:16 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-1\test_portal_applier_non_intera0\tracker.xlsx
+2026-12-15 15:46:16 [INFO] [tracker] Tracker update complete: added=1, skipped_duplicates=0
+2026-12-15 15:46:16 [INFO] [portal_applier] Starting Module 3: Portal Application Assistant (max_links=10)...
+2026-12-15 15:46:16 [WARNING] [portal_applier] Resume file not found at C:\Users\Neel\OneDrive\Documents\resume_ai_project\Neel_Pavasiya_Resume.pdf. Auto-upload will be skipped until Neel_Pavasiya_Resume.pdf is placed in root.
+2026-12-15 15:46:16 [WARNING] [portal_applier] Non-interactive terminal detected; portal assistant requires human-in-the-loop review. Marking nothing automatically—run portal_applier.py interactively to review & submit.
+2026-12-15 15:46:22 [INFO] [main] =================================================================
+2026-12-15 15:46:22 [INFO] [main] Daily Job Automation Pipeline started at 2026-12-15 15:46:22 IST
+2026-12-15 15:46:22 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\OneDrive\Documents\resume_ai_project\Mumbai_Job_Tracker.xlsx
+2026-12-15 15:46:22 [INFO] [scraper] Starting Module 1: Daily Job & HR Lead Discovery...
+2026-12-15 15:46:22 [INFO] [scraper] Running DuckDuckGo query: site:linkedin.com/posts ("Data Analyst" OR "BI Analyst" OR "Power BI") "Mumbai" ("@" OR "gmail.com" OR "hr@")
+2026-12-15 15:46:31 [INFO] [scraper] Running DuckDuckGo query: site:linkedin.com/posts ("Data Science" OR "AI/ML" OR "Machine Learning") ("Mumbai" OR "Remote") ("fresher" OR "intern" OR "0-1") "@"
+2026-12-15 15:46:35 [WARNING] [scraper] DuckDuckGo search error (timelimit=d): No results found.
+2026-12-15 15:46:39 [WARNING] [scraper] DuckDuckGo search error (timelimit=w): No results found.
+2026-12-15 15:46:42 [INFO] [scraper] Running DuckDuckGo query: ("Data Analyst" OR "BI Analyst") "Mumbai" ("fresher" OR "0-1" OR "junior") ("hr@" OR "careers@" OR "send resume")
+2026-12-15 15:46:48 [INFO] [scraper] Running DuckDuckGo query: ("Junior AI" OR "ML Engineer" OR "Data Science Intern") ("Mumbai" OR "Remote") ("hr@" OR "careers@" OR "gmail.com")
+2026-12-15 15:47:02 [INFO] [scraper] Running DuckDuckGo query: site:internshala.com/internship/detail ("data science" OR "data analytics" OR "machine learning") (mumbai OR "work from home")
+2026-12-15 15:47:06 [WARNING] [scraper] DuckDuckGo search error (timelimit=d): No results found.
+2026-12-15 15:47:12 [INFO] [scraper] DuckDuckGo discovery yielded 8 candidate leads
+2026-12-15 15:47:31 [WARNING] [scraper] LinkedIn guest search (Data Science Intern) returned HTTP 429
+2026-12-15 15:47:31 [INFO] [scraper] LinkedIn guest discovery yielded 8 candidate leads
+2026-12-15 15:47:39 [INFO] [scraper] Internshala discovery yielded 13 candidate leads
+2026-12-15 15:47:39 [INFO] [tracker] Tracker update complete: added=25, skipped_duplicates=4
+2026-12-15 15:47:39 [INFO] [scraper] Discovery finished: total_raw=29, added=25, skipped_duplicates=4
+2026-12-15 15:47:39 [INFO] [main] [1/3] Scraper summary: {'raw_found': 29, 'added': 25, 'skipped_duplicates': 4}
+2026-12-15 15:47:39 [INFO] [email_sender] Starting Module 2: AI-Tailored Cold Email Sender (dry_run=True)...
+2026-12-15 15:47:39 [INFO] [email_sender] No Pending rows with valid HR Email addresses found.
+2026-12-15 15:47:39 [INFO] [main] [2/3] Email sender summary: {'eligible': 0, 'sent': 0, 'failed': 0, 'skipped_cap': 0}
+2026-12-15 15:47:39 [INFO] [main] Daily Job Automation Pipeline finished in 76.9s (exit_code=0)
+2026-12-15 15:47:39 [INFO] [main] =================================================================
+2026-12-15 15:47:53 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-2\test_tracker_init_columns_and_0\test_tracker.xlsx
+2026-12-15 15:47:53 [INFO] [tracker] Tracker update complete: added=2, skipped_duplicates=3
+2026-12-15 15:47:53 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-2\test_email_sender_sends_and_up0\tracker.xlsx
+2026-12-15 15:47:53 [INFO] [tracker] Tracker update complete: added=2, skipped_duplicates=0
+2026-12-15 15:47:53 [INFO] [email_sender] Starting Module 2: AI-Tailored Cold Email Sender (dry_run=False)...
+2026-12-15 15:47:53 [INFO] [tracker] Updated row 2 status -> Sent
+2026-12-15 15:47:53 [INFO] [email_sender] Sent email 1/1 (daily total 1/15) to rohan@datacorp.in for Data Analyst at DataCorp Mumbai
+2026-12-15 15:47:53 [INFO] [email_sender] Email sender complete: eligible=1, sent=1, failed=0, deferred_by_cap=0
+2026-12-15 15:47:53 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-2\test_portal_applier_non_intera0\tracker.xlsx
+2026-12-15 15:47:53 [INFO] [tracker] Tracker update complete: added=1, skipped_duplicates=0
+2026-12-15 15:47:53 [INFO] [portal_applier] Starting Module 3: Portal Application Assistant (max_links=10)...
+2026-12-15 15:47:53 [WARNING] [portal_applier] Resume file not found at C:\Users\Neel\OneDrive\Documents\resume_ai_project\Neel_Pavasiya_Resume.pdf. Auto-upload will be skipped until Neel_Pavasiya_Resume.pdf is placed in root.
+2026-12-15 15:47:53 [WARNING] [portal_applier] Non-interactive terminal detected; portal assistant requires human-in-the-loop review. Marking nothing automatically—run portal_applier.py interactively to review & submit.
+2026-12-15 15:54:04 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-3\test_tracker_init_columns_and_0\test_tracker.xlsx
+2026-12-15 15:54:04 [INFO] [tracker] Tracker update complete: added=2, skipped_duplicates=3
+2026-12-15 15:54:04 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-3\test_email_sender_sends_and_up0\tracker.xlsx
+2026-12-15 15:54:04 [INFO] [tracker] Tracker update complete: added=2, skipped_duplicates=0
+2026-12-15 15:54:04 [INFO] [email_sender] Starting Module 2: AI-Tailored Cold Email Sender (dry_run=False)...
+2026-12-15 15:54:04 [INFO] [tracker] Updated row 2 status -> Sent
+2026-12-15 15:54:04 [INFO] [email_sender] Sent email 1/1 (daily total 1/15) to rohan@datacorp.in for Data Analyst at DataCorp Mumbai
+2026-12-15 15:54:04 [INFO] [email_sender] Email sender complete: eligible=1, sent=1, failed=0, deferred_by_cap=0
+2026-12-15 15:54:04 [INFO] [tracker] Initialized new master tracker at C:\Users\Neel\AppData\Local\Temp\pytest-of-Neel\pytest-3\test_portal_applier_non_intera0\tracker.xlsx
+2026-12-15 15:54:04 [INFO] [tracker] Tracker update complete: added=1, skipped_duplicates=0
+2026-12-15 15:54:04 [INFO] [portal_applier] Starting Module 3: Portal Application Assistant (max_links=10)...
+2026-12-15 15:54:04 [WARNING] [portal_applier] Resume file not found at C:\Users\Neel\OneDrive\Documents\resume_ai_project\Neel_Pavasiya_Resume.pdf. Auto-upload will be skipped until Neel_Pavasiya_Resume.pdf is placed in root.
+2026-12-15 15:54:04 [WARNING] [portal_applier] Non-interactive terminal detected; portal assistant requires human-in-the-loop review. Marking nothing automatically—run portal_applier.py interactively to review & submit.
+2026-12-15 15:54:05 [INFO] [main] =================================================================
+2026-12-15 15:54:05 [INFO] [main] Daily Job Automation Pipeline started at 2026-12-15 15:54:05 IST
+2026-12-15 15:54:05 [INFO] [main] Daily Job Automation Pipeline finished in 0.0s (exit_code=0)
+2026-12-15 15:54:05 [INFO] [main] =================================================================

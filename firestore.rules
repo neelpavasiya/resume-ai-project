@@ -1,0 +1,23 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // User profile and analysis collection security rules
+    match /users/{userId} {
+      // Allow user to read and update their own document
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      // Isolated analysis subcollection
+      match /analyses/{analysisId} {
+        // Strict access control: user can only read, write, create, or delete their own analysis documents
+        allow read, write, create, delete: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+
+    // Default deny all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

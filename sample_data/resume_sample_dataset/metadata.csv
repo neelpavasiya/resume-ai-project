@@ -1,0 +1,13 @@
+resume_file,expected_demo_label,reason
+01_strong_data_analyst.txt,Strong Match,"Python, SQL, pandas, Excel, cleaning, visualization, statistics, Power BI and internship."
+02_strong_data_analyst.txt,Strong Match,Most core and preferred skills are evidenced.
+03_good_data_analyst.txt,Good Match,"Most core skills are present, with mainly academic experience."
+04_partial_data_analyst.txt,Partial Match,"Python, Excel and charts are present, but SQL and statistics are limited."
+05_partial_data_analyst.txt,Partial Match,"SQL and Excel are present, but Python/pandas and visualization are limited."
+06_partial_data_analyst.txt,Partial Match,"Python and statistics are present, but SQL and business reporting are not demonstrated."
+07_nonmatch_web_developer.txt,Non-Match,The resume focuses on frontend development and has little data-analysis overlap.
+08_nonmatch_network_engineer.txt,Non-Match,The resume focuses on networking and infrastructure.
+09_nonmatch_graphic_designer.txt,Non-Match,The resume focuses on design rather than analytical skills.
+10_nonmatch_hr.txt,Non-Match,HR operations experience lacks the required technical data skills.
+11_nonmatch_sales.txt,Non-Match,Sales experience has business exposure but lacks technical analysis skills.
+12_borderline_business_analyst.txt,Borderline,"Relevant Excel and KPI reporting, but Python, pandas and technical data processing are missing."

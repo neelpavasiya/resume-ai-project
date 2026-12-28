@@ -1,0 +1,7 @@
+
+    Jane Doe
+    Data Scientist & Machine Learning Engineer
+    Skills: Python, SQL, Pandas, NumPy, Machine Learning, Scikit-learn, TensorFlow, Statistics, Git.
+    Experience: Developed predictive AI models and data analysis pipelines using Python and SQL.
+    Education: M.Sc in Artificial Intelligence.
+    

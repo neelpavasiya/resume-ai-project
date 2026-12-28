@@ -1,0 +1,73 @@
+name: Daily Mumbai Data & AI Job Automation
+
+on:
+  schedule:
+    # 06:30 UTC == 12:00 PM IST (UTC+05:30) daily
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run_email:
+        description: "Preview cold emails without actually sending via Gmail"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  discover-and-email:
+    name: Discover Jobs & Send HR Cold Emails (12:00 PM IST)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: requirements-automation.txt
+
+      - name: Install lightweight automation dependencies
+        run: pip install -r requirements-automation.txt
+
+      - name: Run daily scraper and cold emailer
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [ "${{ inputs.dry_run_email }}" = "true" ]; then
+            python main.py --skip-portal --dry-run-email
+          else
+            python main.py --skip-portal
+          fi
+
+      - name: Commit updated tracker and daily email counter
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Mumbai_Job_Tracker.xlsx
+          if [ -f .daily_email_state.json ]; then
+            git add -f .daily_email_state.json
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: daily job discovery & email sync ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "No changes to Mumbai_Job_Tracker.xlsx."
+          fi
+
+      - name: Upload automation.log artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: automation-log-${{ github.run_number }}
+          path: automation.log
+          retention-days: 14

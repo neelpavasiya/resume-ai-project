@@ -1,0 +1,4 @@
+Rohan Patel
+Education: BSc Computer Science
+Project: Analysed ecommerce data with Python and pandas. Used SQL for customer and product metrics. Created matplotlib charts and Excel KPI reports. Applied basic statistics and handled missing values.
+Skills: Python, SQL, pandas, Excel, matplotlib, data cleaning, statistics.

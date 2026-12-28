@@ -1,0 +1,5 @@
+Anaya Singh
+Education: BTech Electronics
+Experience: Network Engineer
+Configured routers, switches and firewalls. Monitored networks, troubleshot connectivity and maintained network documentation.
+Skills: Networking, Cisco, routing, switching, firewalls, Linux, cybersecurity.

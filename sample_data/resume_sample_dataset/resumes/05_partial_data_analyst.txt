@@ -1,0 +1,5 @@
+Kabir Desai
+Education: BCom
+Experience: MIS Executive
+Wrote SQL queries for operational reports, maintained spreadsheets, validated data and prepared performance summaries.
+Skills: SQL, Excel, reporting, data validation, communication.

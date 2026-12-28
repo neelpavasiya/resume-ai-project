@@ -1,0 +1,5 @@
+Diya Joshi
+Education: BBA
+Experience: Reporting Assistant
+Prepared Excel sales reports, created charts and simple dashboards, and used Python to automate spreadsheet tasks.
+Skills: Excel, Python, reporting, charts, dashboards, communication.

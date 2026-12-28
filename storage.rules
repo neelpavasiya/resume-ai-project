@@ -1,0 +1,17 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Resume folder isolation per user
+    match /resumes/{userId}/{allPaths=**} {
+      // User can only upload, read, and delete their own resume files
+      allow read, write, create, delete: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Default deny all other storage paths
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

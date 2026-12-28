@@ -1,0 +1,12 @@
+Neel Pavasiya
+MSc Artificial Intelligence student with a background in Data Science.
+
+Skills:
+Python, SQL, Pandas, NumPy, Scikit-learn, Machine Learning, Streamlit, MySQL, Git, Power BI, Statistics.
+
+Projects:
+Created sales dashboards, a SQL database, and machine learning analysis projects.
+
+Education:
+BSc Data Science
+MSc Artificial Intelligence
